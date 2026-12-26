@@ -13,7 +13,7 @@ keyPoints:
   - "There is no longer any doubt that AI agents can take over people's work and produce high-quality results in every part of a business. Now I want to move to the stage of understanding how much time working with AI has saved me, and how much the cost of attracting international patients has changed, along with bookings and revenue."
 ---
 
-I work with Genie and Theo. Genie is ChatGPT, and Theo is Claude Code. In our work attracting international patients for MyClinic, Genie mainly produces content, and Theo [codes the service](/en/blog/dev-terms-glossary/).
+I work with Genie and Theo. Genie is ChatGPT, and Theo is Claude Code. In our work attracting international patients for [MyClinic](https://myclinic.io.kr/en), Genie mainly produces content, and Theo [codes the service](/en/blog/dev-terms-glossary/).
 
 Genie and Theo do a lot of work. They edit interview videos and upload them to YouTube, and they make short-form videos and carousel posts and post them on Instagram. They reply to messages directly, not only in English but also in Chinese, Thai, and Japanese. Now that we have Genie and Theo, and ChatGPT's Dots has come out as well, they share everyday office work with me, too.
 

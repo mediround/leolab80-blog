@@ -1,14 +1,19 @@
 ---
 import { Icon } from 'astro-icon/components';
-import { SOCIALS } from '../consts';
+import { AUTHOR, MYCLINIC_URL, SOCIALS } from '../consts';
 import { splitLangPath, t } from '../i18n';
-const social = t(splitLangPath(Astro.url.pathname).lang).social;
+const lang = splitLangPath(Astro.url.pathname).lang;
+const social = t(lang).social;
 const year = new Date().getFullYear();
 ---
 
 <footer>
 	<div class="wrap foot-in">
-		<span>© {year} LEOLAB80</span>
+		<span class="who">
+			<span>© {year} LEOLAB80</span>
+			<a href={AUTHOR.worksFor.url} target="_blank" rel="noopener">{lang === 'ko' ? '메디라운드' : 'Mediround'}</a>
+			<a href={MYCLINIC_URL} target="_blank" rel="noopener">MyClinic</a>
+		</span>
 		<span class="soc">
 			<a href={SOCIALS.instagram} target="_blank" rel="noopener" aria-label={social.instagram}>
 				<Icon name="simple-icons:instagram" size={16} />
@@ -39,6 +44,19 @@ const year = new Date().getFullYear();
 		font-size: 12px;
 		line-height: 16px;
 		color: var(--muted);
+	}
+	.who {
+		display: inline-flex;
+		flex-wrap: wrap;
+		gap: 4px 12px;
+	}
+	.who a {
+		color: inherit;
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.soc {
+		flex: none;
 	}
 	.soc a {
 		margin-left: 12px;

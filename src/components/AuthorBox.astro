@@ -3,6 +3,7 @@
 import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
 import ProfileImage from '../assets/profile-leo.jpg';
+import BrandText from './BrandText.astro';
 import { AUTHOR, SOCIALS } from '../consts';
 import { localizePath, splitLangPath, t } from '../i18n';
 
@@ -23,9 +24,9 @@ const aboutHref = localizePath('/about/', lang);
 	<div>
 		<p class="author-name">
 			<a href={aboutHref}>{AUTHOR.alternateName}</a>
-			<span class="author-title">{ui.author.jobTitle}</span>
+			<span class="author-title"><BrandText text={ui.author.jobTitle} /></span>
 		</p>
-		<p class="author-bio">{ui.author.bio}</p>
+		<p class="author-bio"><BrandText text={ui.author.bio} /></p>
 		<p class="author-links">
 			{showAboutLink && <a class="more" href={aboutHref}>{ui.author.aboutLink}</a>}
 			<span class="author-soc">
@@ -77,6 +78,12 @@ const aboutHref = localizePath('/about/', lang);
 	.author-bio {
 		margin: 0 0 8px;
 		text-align: left;
+	}
+	.author-title :global(a),
+	.author-bio :global(a) {
+		color: inherit;
+		text-decoration: underline;
+		text-underline-offset: 2px;
 	}
 	.author-links {
 		margin: 0;

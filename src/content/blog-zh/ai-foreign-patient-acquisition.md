@@ -11,7 +11,7 @@ keyPoints:
   - "如今，AI智能体能够替代人的工作，在业务的各个环节做出高质量的成果，这一点已经毋庸置疑。接下来，我想进入下一个阶段：弄清和AI协作为我节省了多少时间，国际患者获客成本以及预约和收入发生了多大变化。"
 ---
 
-我和Genie、Theo一起工作。Genie是ChatGPT，Theo是Claude Code。在MyClinic吸引国际患者的工作中，Genie主要负责内容制作，Theo负责[服务的编程工作](/zh/blog/dev-terms-glossary/)。
+我和Genie、Theo一起工作。Genie是ChatGPT，Theo是Claude Code。在[MyClinic](https://myclinic.io.kr/en)吸引国际患者的工作中，Genie主要负责内容制作，Theo负责[服务的编程工作](/zh/blog/dev-terms-glossary/)。
 
 Genie和Theo做的事情真的很多。它们剪辑采访视频并上传到YouTube，制作短视频和卡片式图文，发布到Instagram。除了英语，它们还直接用中文、泰语、日语回复消息。如今有了Genie和Theo，再加上ChatGPT的Dots也推出了，连一般的办公事务也在和我一起做。
 

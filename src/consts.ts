@@ -41,6 +41,9 @@ export const AUTHOR = {
 	bio: '외국인환자 유치를 잘하고 싶은 사람. MyClinic을 개발하고 운영합니다.', // 대표 확정 2026-09-05
 };
 
+// 마이클리닉 — 지금은 영어 화면 하나라 /en 으로 바로 연결한다
+export const MYCLINIC_URL = 'https://myclinic.io.kr/en';
+
 export const SOCIALS = {
 	instagram: 'https://www.instagram.com/leolab_80/',
 	x: 'https://x.com/leolab80',

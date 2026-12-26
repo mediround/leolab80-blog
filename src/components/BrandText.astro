@@ -1,0 +1,25 @@
+---
+// 소개 글·글쓴이 소개 문장에서 회사·마이클리닉 이름이 처음 나오는 곳에 링크를 건다(문장은 그대로).
+// 방향은 블로그 → 회사·마이클리닉만. 반대 방향 링크는 두지 않는다 (대표 2026-12-27)
+import { AUTHOR, MYCLINIC_URL } from '../consts';
+
+interface Props {
+	text: string;
+}
+const { text } = Astro.props;
+const HREF: Record<string, string> = {
+	메디라운드: AUTHOR.worksFor.url,
+	Mediround: AUTHOR.worksFor.url,
+	마이클리닉: MYCLINIC_URL,
+	MyClinic: MYCLINIC_URL,
+};
+const seen = new Set<string>();
+const parts = text.split(/(메디라운드|Mediround|마이클리닉|MyClinic)/).map((s) => {
+	const href = HREF[s];
+	if (!href || seen.has(href)) return { s };
+	seen.add(href);
+	return { s, href };
+});
+---
+
+{parts.map(({ s, href }) => (href ? <a href={href} target="_blank" rel="noopener">{s}</a> : s))}

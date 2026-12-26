@@ -2,6 +2,7 @@
 // LEO 소개 페이지 — 언어별 공용. 한국어 본문 = 대표 확정 원고 그대로(2026-10-07), 번역 = src/i18n.ts (2026-10-14)
 import BaseHead from '../components/BaseHead.astro';
 import AuthorBox from '../components/AuthorBox.astro';
+import BrandText from '../components/BrandText.astro';
 import ContactForm from '../components/ContactForm.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -28,8 +29,8 @@ const personLd = {
 		url: new URL(localizePath('/about/', lang), Astro.site).toString(),
 		image: new URL(ProfileImage.src, Astro.site).toString(),
 		jobTitle: ui.author.jobTitle,
-		// 회사가 아니라 이 블로그를 적는다 — 회사와 블로그는 분리 (대표 2026-12-27)
-		worksFor: { '@type': 'Organization', name: SITE_TITLE, url: Astro.site?.toString() },
+		// 글의 저자 정보와 같은 값 — 블로그에서 회사로는 적극 연결한다 (대표 2026-12-27)
+		worksFor: { '@type': 'Organization', name: AUTHOR.worksFor.name, url: AUTHOR.worksFor.url },
 		knowsAbout: ui.author.knowsAbout,
 		sameAs: Object.values(SOCIALS),
 	},
@@ -49,7 +50,7 @@ const personLd = {
 				<h1>LEO</h1>
 				<div class="tick"></div>
 			</div>
-			{ui.about.map((para) => <p>{para}</p>)}
+			{ui.about.map((para) => <p><BrandText text={para} /></p>)}
 		</main>
 		<AuthorBox showAboutLink={false} />
 		<ContactForm />

@@ -17,7 +17,7 @@ October 26, 2026 — A Record of the Beginning
 
 ## 1. Defining the Future I Want
 
-On October 26, 2026, I began a 20-month project to grow MyClinic, a service operated by Mediround, into a business worth KRW 10 billion and sell it. My target date is June 26, 2028.
+On October 26, 2026, I began a 20-month project to grow [MyClinic](https://myclinic.io.kr/en), a service operated by [Mediround](https://mediround.co.kr), into a business worth KRW 10 billion and sell it. My target date is June 26, 2028.
 
 Running a business, I have spent much of my time dealing with whatever was immediately in front of me. I got through one urgent problem, moved on to the next task, and kept going day by day. I worked hard, but I began to wonder what I would eventually be able to say I had lived for.
 
