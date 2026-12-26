@@ -22,13 +22,15 @@ const personLd = {
 	...(lang === 'ko' ? {} : { inLanguage: LANG_META[lang].htmlLang }),
 	mainEntity: {
 		'@type': 'Person',
+		'@id': `${Astro.site?.toString()}#leo`,
 		name: AUTHOR.name,
 		alternateName: AUTHOR.alternateName,
 		url: new URL(localizePath('/about/', lang), Astro.site).toString(),
 		image: new URL(ProfileImage.src, Astro.site).toString(),
 		jobTitle: ui.author.jobTitle,
-		// 예전 about.astro 는 worksFor 를 두 번 적어 뒤의 값(LEOLAB80)이 실제로 나갔다 — 출력이 바뀌지 않게 그 값만 둔다
-		worksFor: { '@type': 'Organization', name: SITE_TITLE, url: Astro.site?.toString() },
+		// 글의 저자 정보와 같은 값 — 회사(메디라운드) (2026-12-27, 전에는 LEOLAB80 으로 나갔다)
+		worksFor: { '@type': 'Organization', name: AUTHOR.worksFor.name, url: AUTHOR.worksFor.url },
+		knowsAbout: ui.author.knowsAbout,
 		sameAs: Object.values(SOCIALS),
 	},
 };

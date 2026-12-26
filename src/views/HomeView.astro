@@ -23,7 +23,7 @@ const lead = posts[0];
 <!doctype html>
 <html lang={LANG_META[lang].htmlLang}>
 	<head>
-		<BaseHead title={SITE_TITLE} description={ui.siteDescription} />
+		<BaseHead title={ui.homeTitle} shareTitle={SITE_TITLE} description={ui.siteDescription} />
 	</head>
 	<body>
 		<Header />
@@ -40,8 +40,11 @@ const lead = posts[0];
 										src={lead.heroImage}
 										width={1120}
 										height={630}
+										widths={[480, 800, 1120]}
+										sizes="(max-width: 1160px) 100vw, 1120px"
 										alt={lead.title}
 										loading="eager"
+										fetchpriority="high"
 									/>
 								)}
 								<span class="badge">{ui.categories[lead.category]}</span>

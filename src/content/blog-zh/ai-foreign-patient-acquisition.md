@@ -11,7 +11,7 @@ keyPoints:
   - "如今，AI智能体能够替代人的工作，在业务的各个环节做出高质量的成果，这一点已经毋庸置疑。接下来，我想进入下一个阶段：弄清和AI协作为我节省了多少时间，国际患者获客成本以及预约和收入发生了多大变化。"
 ---
 
-我和Genie、Theo一起工作。Genie是ChatGPT，Theo是Claude Code。在MyClinic吸引国际患者的工作中，Genie主要负责内容制作，Theo负责服务的编程工作。
+我和Genie、Theo一起工作。Genie是ChatGPT，Theo是Claude Code。在MyClinic吸引国际患者的工作中，Genie主要负责内容制作，Theo负责[服务的编程工作](/zh/blog/dev-terms-glossary/)。
 
 Genie和Theo做的事情真的很多。它们剪辑采访视频并上传到YouTube，制作短视频和卡片式图文，发布到Instagram。除了英语，它们还直接用中文、泰语、日语回复消息。如今有了Genie和Theo，再加上ChatGPT的Dots也推出了，连一般的办公事务也在和我一起做。
 
@@ -29,7 +29,7 @@ Genie从拍摄的原始素材中挑选片段，制作了一部约3分35秒的正
 <figcaption>Genie剪辑的外国患者YouTube视频 · Steven采访</figcaption>
 </figure>
 
-做完内容之后，它们还会直接回复客户咨询。Theo把Instagram和Facebook Messenger上的咨询接入MyClinic网站内部，还会根据数据集里的信息，向真实客户发送说明。在说明到访准备和医院位置时，我先审阅韩语内容，Genie再读一遍之前的对话和最新消息，确认没有发过同样的说明后再发送。它还会把发出去的英文句子和对应的韩语意思再给我看一遍。
+做完内容之后，它们还会直接回复客户咨询。Theo把Instagram和Facebook Messenger上的咨询接入MyClinic网站内部，还会[根据数据集里的信息](/zh/blog/cheiron-coordinator-assistant/)，向真实客户发送说明。在说明到访准备和医院位置时，我先审阅韩语内容，Genie再读一遍之前的对话和最新消息，确认没有发过同样的说明后再发送。它还会把发出去的英文句子和对应的韩语意思再给我看一遍。
 
 ## 但是，并不是“一键”就能完成的。
 

@@ -25,7 +25,7 @@ keyPoints:
 
 **医院亲自上阵**。曾经，医院把吸引患者的工作交给别人。如今，它们配备自己的协调员，开设自己的渠道，直接寻找患者。中间的位置越来越窄。
 
-**“介绍”的价值降低了**。把前两点合并在一起，结论只有一个。单纯把患者和医院连起来的中介，其价值降低了。如今，搜索框免费就能完成连接。单靠介绍赚取的费用，每年都在减少。
+**“介绍”的价值降低了**。把前两点合并在一起，结论只有一个。单纯把患者和医院连起来的中介，其价值降低了。如今，搜索框免费就能完成连接。[单靠介绍赚取的费用，每年都在减少](/zh/blog/decoupling/)。
 
 <figure>
 <div class="fig-body"><div class="fig-legend"><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="2"/></svg>信息量——增加了</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4"/></svg>中介的价值——降低了</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/></svg>信任的难度——依旧</span></div><svg viewBox="0 0 500 120" role="img" aria-label="从2009年到2026年，信息量上升，中介的价值下降，信任的难度保持不变" xmlns="http://www.w3.org/2000/svg"><path d="M20 116.6 H480" stroke="#000" stroke-width="1.4" vector-effect="non-scaling-stroke"/><polyline points="20,108.8 160,88.5 320,45.0 480,9.0" fill="none" stroke="#000" stroke-width="2" vector-effect="non-scaling-stroke"/><polyline points="20,30.0 160,46.5 320,69.0 480,94.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4" vector-effect="non-scaling-stroke"/><polyline points="20,67.5 250,66.0 480,64.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fig-axis"><span style="left:4%">2009</span><span style="left:96%">2026</span></div></div>

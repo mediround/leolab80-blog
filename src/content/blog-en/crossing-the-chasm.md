@@ -1,6 +1,8 @@
 ---
 title: "Attracting International Patients Before and After the Pandemic, Through the Lens of Crossing the Chasm"
 description: "International patients grew from about 60,000 in 2009 to about 2.01 million in 2025, but business got harder. I revisit how customers changed via Crossing the Chasm."
+seoTitle: "International Patients and Crossing the Chasm"
+seoDescription: "International patients grew from about 60,000 in 2009 to about 2.01 million in 2025, but business got harder. How customers changed, via Crossing the Chasm."
 sourceDate: "2026-10-11T13:53:53"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -20,7 +22,7 @@ The number of international patients, counted as unique individuals, grew from a
 <figcaption>International patients by year (unique individuals per medical institution, repeat visits excluded)<br>Source: <a href="https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490280">Ministry of Health and Welfare, statistics attached to the press release on 2025 international patient attraction results (2026-04-24)</a> (in Korean)</figcaption>
 </figure>
 
-After the pandemic, customers increased, and the market grew, but the business got harder. International patients no longer decide based only on the information that international patient brokers like us provide. Nor do they unconditionally favor Korean medical services as they used to. Customers now arrive having already done a lot of research, so I feel the value I can add by simply introducing hospitals has shrunk.
+After the pandemic, customers increased, and the market grew, but [the business got harder](/en/blog/foreign-patient-cac/). International patients no longer decide based only on the information that international patient brokers like us provide. Nor do they unconditionally favor Korean medical services as they used to. Customers now arrive having already done a lot of research, so I feel [the value I can add by simply introducing hospitals has shrunk](/en/blog/seventeen-years/).
 
 This market is clearly different now from the one I experienced in the past. How should I understand this changed market?
 

@@ -37,16 +37,16 @@ const breadcrumb = [
 const others = (await getPosts(lang)).filter((p) => p.id !== post.id);
 const same = others.filter((p) => p.category === category);
 const rest = others.filter((p) => p.category !== category);
-const related = [...same, ...rest]
-	.sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf())
-	.slice(0, 3);
+// 같은 분류 먼저, 모자라면 다른 분류의 최신 글 (getPosts 가 최신순). 전에는 합친 뒤 다시 날짜순으로 세워 늘 최신 3편만 나왔다
+const related = [...same, ...rest].slice(0, 3);
 ---
 
 <html lang={LANG_META[lang].htmlLang}>
 	<head>
 		<BaseHead
-			title={`${title} — LEOLAB80`}
-			description={description}
+			title={`${post.seoTitle ?? title} — LEOLAB80`}
+			shareTitle={`${title} — LEOLAB80`}
+			description={post.seoDescription ?? description}
 			image={heroImage}
 			post={{ headline: title, pubDate, updatedDate, section: categoryName, keyPoints }}
 				breadcrumb={breadcrumb}
@@ -66,6 +66,8 @@ const related = [...same, ...rest]
 								src={heroImage}
 								width={1200}
 								height={675}
+								widths={[480, 800, 1200]}
+								sizes="(max-width: 1200px) 100vw, 1200px"
 								alt={title}
 								loading="eager"
 								fetchpriority="high"

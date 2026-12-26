@@ -26,7 +26,9 @@ for (const file of fs.readdirSync(blogDir)) {
 	const slug = file.replace(/\.mdx?$/, '');
 	const raw = fs.readFileSync(path.join(blogDir, file), 'utf8');
 	const pick = (k) => raw.match(new RegExp('^' + k + ':\\s*["\']?([^"\'\\n]+)', 'm'))?.[1]?.trim();
-	const when = new Date(pick('updatedDate') || pick('pubDate') || '');
+	// 머리말 시각 = 한국 시각 (src/content.config.ts kstDate 와 같은 규칙)
+	const stamp = pick('updatedDate') || pick('pubDate') || '';
+	const when = new Date(/^\d{4}-\d{2}-\d{2}T[\d:.]+$/.test(stamp) ? `${stamp}+09:00` : stamp);
 	if (Number.isNaN(when.valueOf())) continue;
 	postLastmod['/blog/' + slug + '/'] = when.toISOString();
 	const ms = when.valueOf();

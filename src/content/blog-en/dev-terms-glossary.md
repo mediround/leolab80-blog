@@ -1,6 +1,8 @@
 ---
 title: "Developer Terms Worth Knowing, Even When AI Does the Coding"
 description: "Commit, branch, build, CI: terms you encounter while vibe coding. I explain the terms needed to understand what AI is doing and how far it has progressed, following the workflow from the initial request to deployment."
+seoTitle: "Developer Terms to Know When AI Does the Coding"
+seoDescription: "Commit, branch, build, CI: terms you meet while vibe coding, explained from the first request to deployment so you can follow what AI is doing."
 sourceDate: "2026-09-10T20:56:00"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -11,7 +13,7 @@ keyPoints:
   - "Once you know a few terms, the sentences you use to make requests to AI become more specific, too."
 ---
 
-When you vibe code with the help of an AI agent, you often run into unfamiliar words.
+When you vibe code [with the help of an AI agent](/en/blog/ai-foreign-patient-acquisition/), you often run into unfamiliar words.
 
 “I created a branch.”  
 “I'll commit and push.”  

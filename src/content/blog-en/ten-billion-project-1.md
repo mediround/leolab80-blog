@@ -1,6 +1,8 @@
 ---
 title: "I Chose a Destination Beyond Just Getting Through Each Day"
 description: "On October 26, 2026, I began a 20-month project to grow MyClinic, a service operated by Mediround, into a business worth KRW 10 billion and sell it. My target date is June 26, 2028."
+seoTitle: "A Destination Beyond Getting Through Each Day"
+seoDescription: "On October 26, 2026, I began a 20-month project to grow MyClinic into a business worth KRW 10 billion and sell it. My target date is June 26, 2028."
 sourceDate: "2026-10-27T21:47:43"
 genieReviewed: "2026-10-27" # 번역·원문 대조 = 수지(대표 지시 10-27) — 지니 검수 칸에 대신 기록
 grammarlySkipped: "2026-10-27 대표 결정 「세 언어 모두 지금」 — Grammarly 미실시(번역 = 수지 원문 대조만)"
@@ -23,7 +25,7 @@ Now I want to define the future I want clearly and spend each day working toward
 
 ## 2. Building a Service That Can Be Sold for KRW 10 Billion
 
-The path I have chosen is to make MyClinic a valuable service and sell it for KRW 10 billion. That figure is my target sale price. It also represents my ambition to build a business that is useful enough for someone to recognize its value and want to acquire it.
+The path I have chosen is to make MyClinic [a valuable service](/en/blog/business-definition-ai-era/) and sell it for KRW 10 billion. That figure is my target sale price. It also represents my ambition to build a business that is useful enough for someone to recognize its value and want to acquire it.
 
 MyClinic helps international customers access healthcare in Korea. I want to develop it into a content-driven commerce service where customers can find the information they need, choose suitable healthcare services, and move on to consultations and bookings.
 

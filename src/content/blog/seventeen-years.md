@@ -25,7 +25,7 @@ keyPoints:
 
 **병원이 직접 뛴다.** 한때 병원은 유치를 남에게 맡겼다. 지금은 자체 코디네이터를 두고, 자체 채널을 열고, 직접 환자를 찾는다. 중간에 서 있던 자리가 점점 좁아졌다.
 
-**'소개'의 값이 얇아졌다.** 앞의 둘을 겹치면 결론은 하나다. 단순히 환자와 병원을 연결만 해주던 중개의 값이 얄팍해졌다. 연결은 이제 검색창이 공짜로 해준다. 소개만으로 받던 값은 매년 줄고 있다.
+**'소개'의 값이 얇아졌다.** 앞의 둘을 겹치면 결론은 하나다. 단순히 환자와 병원을 연결만 해주던 중개의 값이 얄팍해졌다. 연결은 이제 검색창이 공짜로 해준다. [소개만으로 받던 값은 매년 줄고 있다](/blog/decoupling/).
 
 <figure>
 <div class="fig-body"><div class="fig-legend"><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="2"/></svg>정보량 — 많아졌다</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4"/></svg>중개의 값 — 얇아졌다</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/></svg>신뢰의 난이도 — 그대로다</span></div><svg viewBox="0 0 500 120" role="img" aria-label="2009년부터 2026년까지 정보량은 오르고 중개의 값은 내리고 신뢰의 난이도는 그대로다" xmlns="http://www.w3.org/2000/svg"><path d="M20 116.6 H480" stroke="#000" stroke-width="1.4" vector-effect="non-scaling-stroke"/><polyline points="20,108.8 160,88.5 320,45.0 480,9.0" fill="none" stroke="#000" stroke-width="2" vector-effect="non-scaling-stroke"/><polyline points="20,30.0 160,46.5 320,69.0 480,94.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4" vector-effect="non-scaling-stroke"/><polyline points="20,67.5 250,66.0 480,64.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fig-axis"><span style="left:4%">2009</span><span style="left:96%">2026</span></div></div>

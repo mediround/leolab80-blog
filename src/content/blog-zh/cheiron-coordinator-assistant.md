@@ -51,7 +51,7 @@ Chiron做好之后，我也在反复测试。这是一种内部测试：输入�
 
 **2. 能够使用工具的AI模型**
 
-Chiron使用的是Google Gemini API。开发时，我用同样的问题对比了ChatGPT、Claude等多个模型，然后做出了选择。我也在根据回答质量，考虑以后是否更换。
+Chiron使用的是Google Gemini API。开发时，我用同样的问题对比了[ChatGPT、Claude](/zh/blog/ai-foreign-patient-acquisition/)等多个模型，然后做出了选择。我也在根据回答质量，考虑以后是否更换。
 
 **3. 读取数据的工具**
 

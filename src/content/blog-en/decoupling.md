@@ -1,6 +1,8 @@
 ---
 title: "Decoupling: Splitting the Value Chain of Attracting International Patients."
 description: "More customers now research Korean hospitals and procedures in advance. I use Teixeira's decoupling to consider separating hospital comparison support from booking, weighing customer effort and revenue."
+seoTitle: "Decoupling the Medical Tourism Value Chain"
+seoDescription: "More customers research Korean hospitals in advance. I use Teixeira's decoupling to consider separating hospital comparison support from booking."
 sourceDate: "2026-10-11T17:20:53"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -11,7 +13,7 @@ keyPoints:
   - "Whether customers would pay for comparison support itself, and what kind of help hospitals would pay for, still needs to be confirmed. The work can only continue if the help customers get, and the reason to bear its cost, are both clear."
 ---
 
-More customers now look up Korean hospitals and procedures in advance. By the time a customer turns to a broker, they may have already done part of the hospital-selection work elsewhere. It has become harder to provide as much value as before just by relaying information between international patients and Korean hospitals.
+More customers now [look up Korean hospitals and procedures in advance](/en/blog/crossing-the-chasm/). By the time a customer turns to a broker, they may have already done part of the hospital-selection work elsewhere. It has become harder to provide as much value as before just by relaying information between international patients and Korean hospitals.
 
 The Customer Value Chain, as Thales S. Teixeira describes it, is the flow of activities customers go through to choose, buy, and use a product or service. It takes what customers look for, what they check, and what they have to do as the unit of analysis.
 

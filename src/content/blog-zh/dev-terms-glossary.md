@@ -11,7 +11,7 @@ keyPoints:
   - "稍微了解一些术语后，向 AI 提出请求的句子也会变得具体起来。"
 ---
 
-借助 AI 智能体进行氛围编程（vibe coding）时，常常会遇到一些陌生的词汇。
+[借助 AI 智能体](/zh/blog/ai-foreign-patient-acquisition/)进行氛围编程（vibe coding）时，常常会遇到一些陌生的词汇。
 
 “我创建了一个分支（branch）。”  
 “我来提交（commit）并推送（push）。”  

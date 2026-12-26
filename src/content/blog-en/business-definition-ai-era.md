@@ -1,6 +1,7 @@
 ---
 title: "The Definition of Business That Will Never Change, Even in the AI Era"
 description: "AI lets one person do more, but that isn't business success. Customer-support and Kenyan small-business studies show the gap, and I restate what business is."
+seoTitle: "A Definition of Business That AI Won't Change"
 sourceDate: "2026-10-13T21:40:36"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -11,7 +12,7 @@ keyPoints:
   - "In the end, a business delivers value to customers, gets paid for it, and keeps that work going, so value has to come before money."
 ---
 
-Working with AI, I can try more things on my own. I create content, draft replies to customers, and build features for the service. With the output right in front of me, it feels as if the business has grown just as much.
+[Working with AI](/en/blog/ai-foreign-patient-acquisition/), I can try more things on my own. I create content, draft replies to customers, and build features for the service. With the output right in front of me, it feels as if the business has grown just as much.
 
 But the fact that things are piling up in front of me is separate from whether the business is doing well. For something to really be a business, customers need a reason to use it, and someone has to pay for it. You have to be able to keep doing the work with the money you receive. That doesn't change in the AI era either. In the end, a business **delivers value to customers, gets paid for it, and keeps that work going.**
 

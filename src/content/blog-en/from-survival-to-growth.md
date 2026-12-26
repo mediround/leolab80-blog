@@ -13,7 +13,7 @@ keyPoints:
 
 This morning, on my way to a meeting, I watched [Toss CEO Seunggun Lee’s talk (in Korean)](https://www.youtube.com/watch?v=GZv6NwaEIxU) again. I had seen it several times before, but today, the word “growth” struck me.
 
-It is day three since I set a goal to grow my service to a value of KRW 10 billion and sell it within 20 months. Setting that goal has made me look back at what I have overlooked in running my business. I wondered why, after so many years, I still had not built a sound business model.
+It is day three since I set [a goal to grow my service to a value of KRW 10 billion and sell it](/en/blog/ten-billion-project-1/) within 20 months. Setting that goal has made me look back at what I have overlooked in running my business. I wondered why, after so many years, I still had not built a sound business model.
 
 Whenever results failed to materialize and the numbers got worse, I was caught up in solving the problems right in front of me. If I could just get through this, things would be fine. An organization would soon have a contract project for me. A better opportunity would come along. I spent a long time hanging on, waiting for the next job.
 

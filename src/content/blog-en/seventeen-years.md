@@ -1,6 +1,7 @@
 ---
 title: "Attracting International Patients for 17 Years: What Has Changed, and What Hasn't"
 description: "I began in 2009. Information is common; hospitals go direct; introductions pay less. But trust, language, and distance remain—a 17-year search for what lasts."
+seoTitle: "17 Years of Attracting International Patients"
 sourceDate: "2026-07-14T15:30:00"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -25,7 +26,7 @@ Three things changed.
 
 **Hospitals go direct.** Hospitals once left the work of attracting patients to others. Now they have their own coordinators, open their own channels, and find patients themselves. The place in the middle has been getting narrower and narrower.
 
-**The value of an "introduction" has declined.** Put the first two together, and there is only one conclusion. The value of brokering that merely connected patients with hospitals has declined. The search bar now makes that connection for free. The fee that introductions alone used to earn is shrinking every year.
+**The value of an "introduction" has declined.** Put the first two together, and there is only one conclusion. The value of brokering that merely connected patients with hospitals has declined. The search bar now makes that connection for free. [The fee that introductions alone used to earn is shrinking every year](/en/blog/decoupling/).
 
 <figure>
 <div class="fig-body"><div class="fig-legend"><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="2"/></svg>Amount of information — increased</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4"/></svg>Value of brokering — declined</span><span><svg viewBox="0 0 40 10" aria-hidden="true"><line x1="0" y1="5" x2="40" y2="5" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/></svg>Difficulty of earning trust — unchanged</span></div><svg viewBox="0 0 500 120" role="img" aria-label="From 2009 to 2026, the amount of information rises, the value of brokering falls, and the difficulty of earning trust stays the same" xmlns="http://www.w3.org/2000/svg"><path d="M20 116.6 H480" stroke="#000" stroke-width="1.4" vector-effect="non-scaling-stroke"/><polyline points="20,108.8 160,88.5 320,45.0 480,9.0" fill="none" stroke="#000" stroke-width="2" vector-effect="non-scaling-stroke"/><polyline points="20,30.0 160,46.5 320,69.0 480,94.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4" vector-effect="non-scaling-stroke"/><polyline points="20,67.5 250,66.0 480,64.5" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fig-axis"><span style="left:4%">2009</span><span style="left:96%">2026</span></div></div>

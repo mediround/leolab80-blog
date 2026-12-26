@@ -12,6 +12,9 @@ export interface Post {
 	lang: Lang;
 	title: string;
 	description: string;
+	/** 검색 결과용으로 줄인 제목·설명(번역본) — 없으면 title·description */
+	seoTitle?: string;
+	seoDescription?: string;
 	pubDate: Date;
 	updatedDate?: Date;
 	category: Category;
@@ -74,6 +77,8 @@ export async function getPosts(lang: Lang): Promise<Post[]> {
 			lang,
 			title: tr.data.title,
 			description: tr.data.description,
+			seoTitle: tr.data.seoTitle,
+			seoDescription: tr.data.seoDescription,
 			pubDate: ko.data.pubDate,
 			updatedDate: ko.data.updatedDate,
 			category: ko.data.category,

@@ -1,6 +1,8 @@
 ---
 title: "Attracting International Patients on My Own with AI — How Far Can AI Go?"
 description: "My experience attracting international patients with Genie (ChatGPT) and Theo (Claude Code), from video editing to customer guidance: what worked, what needed human input, and how I reorganized our workflow."
+seoTitle: "Attracting International Patients Alone with AI"
+seoDescription: "Attracting international patients with ChatGPT and Claude Code, from video editing to customer guidance: what worked and what still needed human input."
 sourceDate: "2026-10-08T23:07:47"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -11,7 +13,7 @@ keyPoints:
   - "There is no longer any doubt that AI agents can take over people's work and produce high-quality results in every part of a business. Now I want to move to the stage of understanding how much time working with AI has saved me, and how much the cost of attracting international patients has changed, along with bookings and revenue."
 ---
 
-I work with Genie and Theo. Genie is ChatGPT, and Theo is Claude Code. In our work attracting international patients for MyClinic, Genie mainly produces content, and Theo codes the service.
+I work with Genie and Theo. Genie is ChatGPT, and Theo is Claude Code. In our work attracting international patients for MyClinic, Genie mainly produces content, and Theo [codes the service](/en/blog/dev-terms-glossary/).
 
 Genie and Theo do a lot of work. They edit interview videos and upload them to YouTube, and they make short-form videos and carousel posts and post them on Instagram. They reply to messages directly, not only in English but also in Chinese, Thai, and Japanese. Now that we have Genie and Theo, and ChatGPT's Dots has come out as well, they share everyday office work with me, too.
 
@@ -29,7 +31,7 @@ From the raw footage, Genie picked out segments and made a main video of about 3
 <figcaption>An international patient YouTube video edited by Genie · Interview with Steven</figcaption>
 </figure>
 
-After content production, they also answer customer inquiries directly. Theo routes inquiries from Instagram and Facebook Messenger to the MyClinic site and sends guidance to real customers based on our dataset. When we guide customers on preparing for their visit and on the clinic's location, I review the Korean content first. Then Genie reads the earlier conversation and the latest messages, checks that the same guidance hasn't already been sent, and sends it. It also shows me the English sentences it sent, along with their Korean meanings.
+After content production, they also answer customer inquiries directly. Theo routes inquiries from Instagram and Facebook Messenger to the MyClinic site and sends guidance to real customers [based on our dataset](/en/blog/cheiron-coordinator-assistant/). When we guide customers on preparing for their visit and on the clinic's location, I review the Korean content first. Then Genie reads the earlier conversation and the latest messages, checks that the same guidance hasn't already been sent, and sends it. It also shows me the English sentences it sent, along with their Korean meanings.
 
 ## But it didn't come together with a single “click.”
 

@@ -1,6 +1,8 @@
 ---
 title: "How I Used AI to Build an AI Chatbot That Helps Medical Interpreter-Coordinators"
 description: "How I built Chiron, an AI chatbot that supports international patient consultations, with attention to accuracy and consultation time, sample-question tests, and four essentials for development."
+seoTitle: "AI Chatbot for Medical Interpreter-Coordinators"
+seoDescription: "How I built Chiron, an AI chatbot that supports international patient consultations: accuracy, consultation time, and four essentials for development."
 sourceDate: "2026-10-12T23:18:30"
 genieReviewed: "2026-10-14"
 grammarlyChecked: "2026-10-14"
@@ -51,7 +53,7 @@ I gathered clinic information, procedure prices, and procedure descriptions, and
 
 **2. An AI model that can use tools**
 
-Chiron uses the Google Gemini API. During development, I compared several models, including ChatGPT and Claude, by asking them the same questions, and then chose one. Based on the quality of its answers, I'm also considering switching later.
+Chiron uses the Google Gemini API. During development, I compared several models, including [ChatGPT and Claude](/en/blog/ai-foreign-patient-acquisition/), by asking them the same questions, and then chose one. Based on the quality of its answers, I'm also considering switching later.
 
 **3. Tools that read data**
 

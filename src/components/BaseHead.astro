@@ -9,16 +9,17 @@ import {
 	AUTHOR,
 	GSC_VERIFICATION,
 	NAVER_VERIFICATION,
-	SITE_DESCRIPTION,
 	SITE_TITLE,
 	SOCIALS,
 } from '../consts';
 import GoogleAnalytics from './GoogleAnalytics.astro';
-import { LANG_META, type Lang, localizePath, splitLangPath, t } from '../i18n';
+import { LANG_META, LANGS, type Lang, localizePath, splitLangPath, t } from '../i18n';
 import { getAlternates } from '../lib/posts';
 
 interface Props {
 	title: string;
+	/** 공유 제목(og·twitter)을 <title> 과 다르게 둘 때만 — 홈 */
+	shareTitle?: string;
 	description: string;
 	image?: ImageMetadata;
 	imageAlt?: string;
@@ -48,21 +49,22 @@ const ogAlternates = (Object.keys(hreflang) as Lang[]).filter((l) => l !== lang)
 const aboutURL = new URL(localizePath('/about/', lang), Astro.site).toString();
 const logoURL = new URL('/logo.png', Astro.site).toString();
 
-const { title, description, image = FallbackImage, imageAlt = title, post, breadcrumb, noindex, translationOf } = Astro.props;
+const { title, shareTitle = title, description, image = FallbackImage, imageAlt = shareTitle, post, breadcrumb, noindex, translationOf } = Astro.props;
 const ogImage = new URL(image.src, Astro.site).toString();
-const isHome = Astro.url.pathname === '/';
+const isHome = basePath === '/'; // 영문·중문 홈도 포함 (2026-12-27)
 const socials = Object.values(SOCIALS);
 
 // 저자·발행처 엔티티(글 JSON-LD와 홈 Organization에서 공유)
 const author = {
 	'@type': 'Person',
+	'@id': `${siteURL}#leo`,
 	name: AUTHOR.name,
 	alternateName: AUTHOR.alternateName,
 	url: aboutURL,
 	jobTitle: ui.author.jobTitle,
 	image: new URL(ProfileImage.src, Astro.site).toString(),
 	worksFor: { '@type': 'Organization', name: AUTHOR.worksFor.name, url: AUTHOR.worksFor.url },
-	knowsAbout: AUTHOR.knowsAbout,
+	knowsAbout: ui.author.knowsAbout,
 	sameAs: socials,
 };
 const orgLogo = { '@type': 'ImageObject', url: logoURL };
@@ -77,7 +79,7 @@ const siteJsonLd = isHome && {
 			name: SITE_TITLE,
 			url: siteURL,
 			logo: orgLogo,
-			description: SITE_DESCRIPTION,
+			description: ui.siteDescription,
 			sameAs: socials,
 			founder: author,
 		},
@@ -86,8 +88,8 @@ const siteJsonLd = isHome && {
 			'@id': `${siteURL}#website`,
 			name: SITE_TITLE,
 			url: siteURL,
-			description: SITE_DESCRIPTION,
-			inLanguage: 'ko',
+			description: ui.siteDescription,
+			inLanguage: LANGS.map((l) => LANG_META[l].htmlLang),
 			publisher: { '@id': `${siteURL}#organization` },
 		},
 	],
@@ -182,7 +184,7 @@ const breadcrumbLd = breadcrumb &&
 <meta property="og:locale" content={meta.ogLocale} />
 {ogAlternates.map((o) => <meta property="og:locale:alternate" content={o} />)}
 <meta property="og:url" content={canonicalURL} />
-<meta property="og:title" content={title} />
+<meta property="og:title" content={shareTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={ogImage} />
 <meta property="og:image:alt" content={imageAlt} />
@@ -200,7 +202,7 @@ const breadcrumbLd = breadcrumb &&
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={title} />
+<meta name="twitter:title" content={shareTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImage} />
 <meta name="twitter:image:alt" content={imageAlt} />

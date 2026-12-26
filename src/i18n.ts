@@ -40,6 +40,8 @@ export function splitLangPath(pathname: string): { lang: Lang; basePath: string 
 }
 
 type Dict = {
+	/** 홈의 <title> — 검색 결과·브라우저 탭에만 보인다. 화면·공유 제목은 SITE_TITLE 그대로 (대표 2026-12-27) */
+	homeTitle: string;
 	siteDescription: string;
 	blogDescription: string;
 	aboutDescription: string;
@@ -62,7 +64,7 @@ type Dict = {
 	pagerLabel: string;
 	share: { label: string; facebook: string; x: string; linkedin: string; copy: string; copied: string };
 	social: { instagram: string; x: string; linkedin: string; youtube: string };
-	author: { label: string; jobTitle: string; bio: string; photoAlt: string; aboutLink: string };
+	author: { label: string; jobTitle: string; knowsAbout: string[]; bio: string; photoAlt: string; aboutLink: string };
 	contact: {
 		title: string;
 		email: string;
@@ -82,6 +84,7 @@ type Dict = {
 
 export const UI: Record<Lang, Dict> = {
 	ko: {
+		homeTitle: 'LEOLAB80 — 외국인환자 유치와 AI, 비즈니스',
 		siteDescription: SITE_DESCRIPTION,
 		blogDescription: BLOG_DESCRIPTION,
 		aboutDescription: ABOUT_DESCRIPTION,
@@ -119,6 +122,7 @@ export const UI: Record<Lang, Dict> = {
 		author: {
 			label: '글쓴이',
 			jobTitle: AUTHOR.jobTitle,
+			knowsAbout: AUTHOR.knowsAbout,
 			bio: AUTHOR.bio,
 			photoAlt: 'LEO(신영종) 프로필 사진',
 			aboutLink: 'LEO 소개 →',
@@ -148,6 +152,7 @@ export const UI: Record<Lang, Dict> = {
 		],
 	},
 	en: {
+		homeTitle: 'LEOLAB80 — Attracting International Patients, AI & Business',
 		siteDescription:
 			'Notes on attracting international patients, on business, and on what lies in between. Written by LEO.',
 		blogDescription:
@@ -196,6 +201,7 @@ export const UI: Record<Lang, Dict> = {
 		author: {
 			label: 'Author',
 			jobTitle: 'CEO, Mediround',
+			knowsAbout: ['Attracting international patients', 'Medical tourism', 'MyClinic'],
 			bio: 'Someone who wants to get better at attracting international patients. I build and run MyClinic.',
 			photoAlt: 'Profile photo of LEO',
 			aboutLink: 'About LEO →',
@@ -228,6 +234,7 @@ export const UI: Record<Lang, Dict> = {
 		],
 	},
 	zh: {
+		homeTitle: 'LEOLAB80 — 吸引国际患者、AI与商业',
 		siteDescription: '关于吸引国际患者、商业以及两者之间的思考。由 LEO 亲自撰写的记录。',
 		blogDescription:
 			'按时间倒序汇集 LEOLAB80 的全部文章。LEO 亲自记录了在吸引国际患者一线的经历、用 AI 做这项工作的尝试，以及其间的思考。',
@@ -274,6 +281,7 @@ export const UI: Record<Lang, Dict> = {
 		author: {
 			label: '作者',
 			jobTitle: 'Mediround CEO',
+			knowsAbout: ['吸引国际患者', '医疗旅游', 'MyClinic'],
 			bio: '一个想更好地吸引国际患者的人。开发并运营 MyClinic。',
 			photoAlt: 'LEO 的头像',
 			aboutLink: '关于 LEO →',
