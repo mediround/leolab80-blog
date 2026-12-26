@@ -28,8 +28,8 @@ const personLd = {
 		url: new URL(localizePath('/about/', lang), Astro.site).toString(),
 		image: new URL(ProfileImage.src, Astro.site).toString(),
 		jobTitle: ui.author.jobTitle,
-		// 글의 저자 정보와 같은 값 — 회사(메디라운드) (2026-12-27, 전에는 LEOLAB80 으로 나갔다)
-		worksFor: { '@type': 'Organization', name: AUTHOR.worksFor.name, url: AUTHOR.worksFor.url },
+		// 회사가 아니라 이 블로그를 적는다 — 회사와 블로그는 분리 (대표 2026-12-27)
+		worksFor: { '@type': 'Organization', name: SITE_TITLE, url: Astro.site?.toString() },
 		knowsAbout: ui.author.knowsAbout,
 		sameAs: Object.values(SOCIALS),
 	},
