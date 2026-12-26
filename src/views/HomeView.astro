@@ -23,12 +23,12 @@ const lead = posts[0];
 <!doctype html>
 <html lang={LANG_META[lang].htmlLang}>
 	<head>
-		<BaseHead title={`${SITE_TITLE} — ${ui.siteTagline}`} description={ui.siteDescription} />
+		<BaseHead title={SITE_TITLE} description={ui.siteDescription} />
 	</head>
 	<body>
 		<Header />
 		<main class="wrap home">
-			<h1 class="sr-only">{SITE_TITLE} — {ui.siteTagline}</h1>
+			<h1 class="sr-only">{SITE_TITLE}</h1>
 			{
 				lead && (
 					<section class="hero">
@@ -90,7 +90,7 @@ const lead = posts[0];
 		padding: 2.4rem 0 0;
 	}
 	a {
-		color: #000;
+		color: var(--ink);
 	}
 	.sec-row {
 		display: flex;
@@ -108,7 +108,7 @@ const lead = posts[0];
 	.lead-img {
 		position: relative;
 		aspect-ratio: 16 / 9;
-		border: 1px solid #000;
+		border: 1px solid var(--line);
 		overflow: hidden;
 	}
 	.lead-img :global(img),
@@ -119,8 +119,9 @@ const lead = posts[0];
 	}
 	.lead-title {
 		text-align: center;
-		font-size: 34px;
-		line-height: 1.35;
+		font-size: 28px;
+		line-height: 1.3;
+		letter-spacing: -0.02em;
 		margin: 22px auto 0;
 		max-width: 860px;
 	}
@@ -134,11 +135,11 @@ const lead = posts[0];
 	.card-img {
 		position: relative;
 		aspect-ratio: 4 / 3;
-		border: 1px solid #000;
+		border: 1px solid var(--line);
 		overflow: hidden;
 	}
 	.card-title {
-		font-size: 17px;
+		font-size: 16px;
 		line-height: 1.45;
 		margin: 12px 0 0;
 	}

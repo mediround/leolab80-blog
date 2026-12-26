@@ -29,9 +29,6 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 	}
 	<div class="wrap mast">
 		<div class="mast-line"><a href={localizePath('/', lang)} class="logo">{SITE_TITLE}</a></div>
-		<div class="mast-line"><span class="tag">{ui.siteTagline}</span></div>
-		{/* 번역 페이지: 로고 크기를 한국어 페이지와 같게 — 한국어 태그라인 폭을 보이지 않게 재서 쓴다 */}
-		{lang !== 'ko' && <span class="tag tag-ref" aria-hidden="true">{t('ko').siteTagline}</span>}
 	</div>
 
 	<nav class="nav" aria-label={ui.navLabel}>
@@ -52,25 +49,6 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 </header>
 
 <script is:inline>
-	(function () {
-		function fit() {
-			var logo = document.querySelector('.mast .logo');
-			var tag = document.querySelector('.mast .tag-ref') || document.querySelector('.mast .tag');
-			if (!logo || !tag) return;
-			logo.style.fontSize = '';
-			var tagW = tag.getBoundingClientRect().width;
-			var logoW = logo.getBoundingClientRect().width;
-			if (logoW > 0 && tagW > 0) {
-				var cur = parseFloat(getComputedStyle(logo).fontSize);
-				logo.style.fontSize = (cur * tagW) / logoW + 'px';
-			}
-		}
-		if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-		window.addEventListener('load', fit);
-		window.addEventListener('resize', fit);
-		fit();
-	})();
-
 	// 휴대폰 메뉴 열고 닫기 — has-js 가 붙어야만 CSS 가 링크를 접는다(스크립트 실패 시 메뉴가 사라지지 않게)
 	(function () {
 		var nav = document.querySelector('header .nav');
@@ -99,61 +77,33 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 	header {
 		margin: 0;
 	}
-	.util {
-		border-bottom: 1px solid #000;
-	}
-	.util-in {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		padding: 9px 0;
-		font-size: 11px;
-		letter-spacing: 0.14em;
-	}
-	.soc a {
-		margin-left: 14px;
-		display: inline-flex;
-		align-items: center;
-		color: #000;
-	}
 	.mast {
 		text-align: center;
 		padding: 40px 0 14px;
 	}
-	/* 언어 토글 (2026-10-14) — 로고 위 오른쪽 작은 한 줄. 지금 언어는 굵게+밑줄 */
+	/* 언어 토글 (2026-10-14) — 로고 위 오른쪽 작은 한 줄. 지금 언어는 굵게 + 파란 밑줄(선택 표시) */
 	.langbar {
 		display: flex;
 		justify-content: flex-end;
 		align-items: center;
 		padding-top: 14px;
-		font-size: 12px;
+		font-size: 14px;
 		line-height: 1;
-		letter-spacing: 0.04em;
 	}
 	.langbar a {
-		color: #000;
+		color: var(--muted);
 	}
 	.lang-on {
-		font-weight: 700;
-		border-bottom: 1.5px solid #000;
+		font-weight: 600;
+		border-bottom: 1.5px solid var(--blue);
 		padding-bottom: 2px;
 	}
 	.lang-sep {
 		margin: 0 9px;
-		color: #999;
+		color: var(--muted);
 	}
 	.langbar + .mast {
 		padding-top: 22px;
-	}
-	.mast {
-		position: relative;
-	}
-	.tag-ref {
-		position: absolute;
-		left: 0;
-		top: 0;
-		visibility: hidden;
-		pointer-events: none;
 	}
 	.mast-line {
 		text-align: center;
@@ -162,23 +112,15 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 	.logo {
 		font-family: var(--font-sans);
 		font-weight: 700;
-		font-size: 52px; /* JS가 태그라인 폭에 맞춰 재조정 */
+		font-size: 48px; /* 부제는 2026-12-26 대표 지시로 뺌 */
 		letter-spacing: 0; /* 철자 붙임 */
 		line-height: 1;
 		display: inline-block;
-		color: #000;
-	}
-	.tag {
-		display: inline-block;
-		white-space: nowrap;
-		max-width: 100%;
-		font-size: 13px;
-		font-weight: 400;
-		margin-top: 12px;
+		color: var(--ink);
 	}
 	.nav {
-		border-top: 1px solid #000;
-		border-bottom: 2px solid #000;
+		border-top: 1px solid var(--line);
+		border-bottom: 1px solid var(--line);
 		margin-top: 18px;
 	}
 	.nav-in {
@@ -186,12 +128,12 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 		justify-content: center;
 		gap: 34px;
 		padding: 13px 0;
-		font-size: 13px;
-		letter-spacing: 0.12em;
-		font-weight: 500;
+		font-size: 14px;
+		line-height: 20px;
+		font-weight: 600;
 	}
 	.nav-in a {
-		color: #000;
+		color: var(--ink);
 	}
 	/* 번역 페이지의 카테고리 이름은 한국어보다 길다 — 좁은 PC 폭에서 넘치지 않게 두 줄 허용 */
 	:global(html:not([lang='ko'])) .nav-in {
@@ -203,16 +145,9 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 		display: none;
 	}
 	@media (max-width: 720px) {
-		/* 번역 태그라인(영어)이 휴대폰 폭보다 길면 두 줄로 */
-		:global(html:not([lang='ko'])) .tag:not(.tag-ref) {
-			white-space: normal;
-			text-wrap: balance;
-			line-height: 1.5;
-		}
 		/* JS 가 없을 때의 대체 모양(예전과 같음) */
 		.nav-in {
 			gap: 18px;
-			font-size: 12px;
 			flex-wrap: wrap;
 		}
 		.nav.has-js .nav-toggle {
@@ -225,11 +160,11 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 			border: 0;
 			border-radius: 0;
 			background: none;
-			color: #000;
+			color: var(--ink);
 			font: inherit;
-			font-size: 12px;
-			font-weight: 500;
-			letter-spacing: 0.12em;
+			font-size: 14px;
+			line-height: 20px;
+			font-weight: 600;
 			cursor: pointer;
 		}
 		.burger {
@@ -242,7 +177,7 @@ const toggleLangs = (Object.keys(toggle) as Lang[]).filter((l) => toggle[l]);
 		.burger span {
 			display: block;
 			height: 1.5px;
-			background: #000;
+			background: var(--ink);
 			transition: transform 0.2s ease, opacity 0.2s ease;
 		}
 		.nav.is-open .burger span:nth-child(1) {

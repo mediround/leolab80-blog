@@ -1,17 +1,26 @@
 /*
-  LEOLAB80 — Vogue 스타일 흑백 편집형 테마
-  전부 블랙(#000) on 화이트, 각진 괘선, 명조 본문, 좌우 justify.
+  LEOLAB80 — 메디라운드 공통 디자인 기준 v1.2 의 색·글꼴 (2026-12-26 대표 지시)
+  기준 문서 = myclinic_platform docs/design-quick-reference.md · Drive MAIN 「메디라운드 공통 디자인 기준」 폴더.
+  배치(각진 모서리·가운데 로고·카테고리별 3편)는 블로그 원래 모양 그대로다.
+
+  글자 = Pretendard 하나 · 제목·라벨·버튼 600 · 본문 400 (로고만 700)
+    글 제목 24→28 · 구역 제목 20(홈·목록 24→28) · 카드 제목·본문·버튼 16 · 보조 글 14 (12 = 푸터·좁은 도표 라벨만)
+  색 = 버튼·넓은 면은 검정, 파랑은 링크·선택 표시에만 작게.
+  이 파일이 색·글꼴의 단일 정의처다. 구성요소에 색 값을 직접 적지 않는다.
 */
 
 :root {
-	--ink: #000;
+	--ink: #181818; /* 제목·본문·버튼·배지 */
 	--paper: #fff;
-	--muted: #555; /* 날짜·메타 (무채색) */
-	--line: #000;
-	--line-thin: #d8d8d8;
+	--muted: #6b6b6e; /* 날짜·설명·캡션 */
+	--soft: #f5f5f5; /* 구역 바탕·푸터 */
+	--line: #e6e6e6; /* 구분선·사진 테두리 */
+	--line-thin: var(--line);
+	--blue: #0057ff; /* 링크·선택 표시 */
+	--blue-text: #0046cc; /* 파란 작은 글자·올려놓았을 때 */
 	--content: 1120px;
 	--prose: 720px;
-	--font-sans: 'Noto Sans KR', 'Malgun Gothic', system-ui, -apple-system, sans-serif;
+	--font-sans: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
 	--font-display: var(--font-sans);
 	--font-serif: var(--font-sans);
 }
@@ -31,7 +40,7 @@ body {
 	background: var(--paper);
 	color: var(--ink);
 	font-size: 16px;
-	line-height: 1.85;
+	line-height: 1.6;
 	word-break: keep-all;
 	overflow-wrap: break-word;
 	-webkit-font-smoothing: antialiased;
@@ -51,15 +60,27 @@ h5,
 h6 {
 	font-family: var(--font-sans);
 	color: var(--ink);
-	line-height: 1.4;
-	font-weight: 700;
+	line-height: 1.45;
+	font-weight: 600;
 	margin: 0 0 0.5rem 0;
 	letter-spacing: -0.01em;
+}
+
+b,
+strong {
+	font-weight: 600;
 }
 
 a {
 	color: var(--ink);
 	text-decoration: none;
+}
+
+/* 버튼·입력 칸은 브라우저 기본 글꼴(Arial)을 쓰므로 본문 글꼴을 물려받게 한다 */
+button,
+input,
+textarea {
+	font-family: inherit;
 }
 
 p {
@@ -86,9 +107,9 @@ hr {
 
 /* 카테고리 kicker */
 .kicker {
-	font-size: 11px;
-	letter-spacing: 0.2em;
-	font-weight: 700;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
 	text-transform: none;
 	margin: 0 0 10px;
 	display: inline-block;
@@ -99,40 +120,43 @@ hr {
 	position: absolute;
 	top: 0;
 	left: 0;
-	background: #000;
-	color: #fff;
-	font-size: 11px;
-	letter-spacing: 0.1em;
-	font-weight: 500;
-	padding: 5px 11px;
+	background: var(--ink);
+	color: var(--paper);
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+	padding: 5px 12px;
 	z-index: 1;
 }
 
 /* 날짜·메타 */
 .meta {
-	font-size: 12px;
-	letter-spacing: 0.1em;
+	font-size: 14px;
+	line-height: 20px;
 	color: var(--muted);
 }
 
 /* 더보기 링크 */
 .more {
-	font-size: 12px;
-	letter-spacing: 0.12em;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
 	border-bottom: 1px solid var(--ink);
 	padding-bottom: 2px;
 }
 
 /* 굵은 섹션 구분선 */
 .rule-thick {
-	border-top: 3px solid var(--line);
+	border-top: 1px solid var(--line);
 	margin: 3rem 0 1.6rem;
 }
 
 /* 섹션 헤딩(짧은 밑줄) */
 .sec-head {
-	font-size: 22px;
-	font-weight: 700;
+	font-size: 28px;
+	line-height: 1.3;
+	letter-spacing: -0.02em;
+	font-weight: 600;
 	display: inline-block;
 	border-bottom: 2px solid var(--ink);
 	padding-bottom: 8px;
@@ -149,31 +173,44 @@ hr {
 	width: var(--prose);
 	max-width: calc(100% - 3em);
 	margin: 0 auto;
-	font-size: 16.5px;
-	line-height: 1.95;
+	font-size: 16px;
+	line-height: 1.6;
 }
 .prose p {
 	text-align: justify;
 }
+/* 본문 링크 — 저자 칸(.author)의 이름·아이콘은 검정 그대로 */
+.prose:not(.author) :is(p, li, td, blockquote) a {
+	color: var(--blue);
+}
+.prose:not(.author) :is(p, li, td, blockquote) a:hover {
+	color: var(--blue-text);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
 .prose h2 {
-	font-size: 22px;
+	font-size: 20px;
+	line-height: 1.35;
 	margin: 2.2em 0 0.8em;
 	padding-top: 1.2em;
 	border-top: 1px solid var(--line-thin);
 }
 .prose h3 {
-	font-size: 18px;
+	font-size: 16px;
 	margin: 1.8em 0 0.6em;
 }
 .prose blockquote {
 	border-left: 2px solid var(--ink);
 	margin: 1.6em 0;
 	padding: 0.2em 0 0.2em 1.2em;
-	font-style: italic;
+}
+/* 기준에 기울임이 없다 — 영어 글의 책·저널 이름은 굵기로 구분하지 않고 그대로 둔다 */
+.prose em {
+	font-style: normal;
 }
 .prose code {
 	font-family: ui-monospace, 'Courier New', monospace;
-	font-size: 0.9em;
+	font-size: 14px;
 	border: 1px solid var(--line-thin);
 	padding: 1px 5px;
 }
@@ -194,14 +231,14 @@ hr {
 	overflow-x: auto;
 	border-collapse: collapse;
 	margin: 2.2em 0;
-	font-size: 0.95em;
-	line-height: 1.7;
+	font-size: 16px;
+	line-height: 1.6;
 	text-align: left;
 }
 .prose table th {
 	text-align: left;
-	font-weight: 700;
-	border-bottom: 2px solid var(--line);
+	font-weight: 600;
+	border-bottom: 1px solid var(--ink);
 	padding: 0.65em 0.9em 0.65em 0;
 	white-space: nowrap;
 }
@@ -233,26 +270,23 @@ hr {
 	margin: 0 auto;
 }
 .prose figure figcaption {
-	font-size: 13px;
-	line-height: 1.6;
+	font-size: 14px;
+	line-height: 20px;
 	color: var(--muted);
 	text-align: center;
 	margin-top: 0.9rem;
-	letter-spacing: 0.01em;
 }
 .prose figure figcaption b {
 	color: var(--ink);
-	font-weight: 700;
 }
 .prose figure figcaption a {
-	color: inherit;
+	color: var(--blue-text);
 	text-decoration: underline;
 	text-underline-offset: 2px;
 }
 
-/* 그림 안 글자 기준 (2026-10-11 대표 지시 — 본문과 맞춤)
-   글 제목 32px(휴대폰 26) · 소제목 22/18px · 본문 16.5px
-   그림 안 이름·수치 14px · 단위·비율·보조 설명·캡션·출처 13px
+/* 그림 안 글자 기준 (2026-10-11 대표 지시 — 본문과 맞춤 · 2026-12-26 공통 기준 값으로)
+   그림 안 이름·수치 14px/600 · 단위·비율·보조 설명·캡션·출처 14px/400 회색 · 휴대폰의 좁은 라벨 줄·축 글자만 12px
    글자는 SVG <text> 가 아니라 HTML 로 둔다 → 화면 폭이 줄어도 글자 크기가 그대로다.
    SVG 에는 도형만 그린다. */
 .prose .fig-body {
@@ -264,7 +298,7 @@ hr {
 	max-width: 100%;
 }
 .prose .fig-note {
-	font-size: 13px;
+	font-size: 14px;
 	color: var(--muted);
 	margin-bottom: 0.6em;
 }
@@ -288,7 +322,7 @@ hr {
 .prose .chart-bars b {
 	flex-shrink: 0;
 	font-size: 14px;
-	font-weight: 700;
+	font-weight: 600;
 	margin-bottom: 6px;
 	white-space: nowrap;
 }
@@ -321,11 +355,10 @@ hr {
 }
 .prose .fig-labels b {
 	display: block;
-	font-weight: 700;
 }
 .prose .fig-labels small {
 	display: block;
-	font-size: 13px;
+	font-size: 14px;
 	color: var(--muted);
 }
 .prose .fig-labels .nowrap {
@@ -367,10 +400,10 @@ hr {
 }
 .prose .fig-box.invert {
 	background: var(--ink);
-	color: #fff;
+	color: var(--paper);
 }
 .prose .fig-box.invert small {
-	color: #fff;
+	color: var(--paper);
 }
 .prose .fig-box.center,
 .prose .fig-box.narrow,
@@ -386,12 +419,11 @@ hr {
 }
 .prose .fig-box b {
 	display: block;
-	font-weight: 700;
 }
 .prose .fig-box small {
 	display: block;
 	margin-top: 4px;
-	font-size: 13px;
+	font-size: 14px;
 	color: var(--muted);
 }
 .prose .fig-stubs {
@@ -471,7 +503,7 @@ hr {
 	position: relative;
 	height: 1.4em;
 	margin-top: 6px;
-	font-size: 13px;
+	font-size: 14px;
 	color: var(--muted);
 }
 .prose .fig-axis > span {
@@ -496,7 +528,6 @@ hr {
 	padding-bottom: 10px;
 	border-bottom: 1.4px solid var(--ink);
 	text-align: center;
-	font-weight: 700;
 }
 .prose .fig-compare span {
 	display: block;
@@ -524,35 +555,55 @@ hr {
 		margin: 0 -10px 6px;
 	}
 	.prose .fig-labels {
-		font-size: 12.5px;
+		font-size: 12px;
 	}
 	.prose .fig-labels > span {
 		padding: 0;
 	}
-	.prose .fig-labels small {
-		font-size: 11px;
-		letter-spacing: -0.02em;
+	.prose .fig-labels small,
+	.prose .fig-axis {
+		font-size: 12px;
+	}
+	.sec-head {
+		font-size: 24px;
 	}
 }
 
+/* 본문 그림(SVG)의 선·면 색도 같은 값으로 — 글 원고(md)의 옛 색 값은 그대로 두고 여기서 바꾼다 */
+.prose svg :is([stroke='#000'], [stroke='#111']) {
+	stroke: var(--ink);
+}
+.prose svg [stroke='#777'] {
+	stroke: var(--muted);
+}
+.prose svg [fill='#e3e3e3'] {
+	fill: var(--line);
+}
+.prose svg [fill='#6e6e6e'] {
+	fill: var(--muted);
+}
+.prose svg [fill='#444444'] {
+	fill: var(--ink);
+}
+
 /* 대화 재생 그림 — 실제 대화 기록을 HTML 로 옮겨 순서대로 보여준다(2026-10-12 케이론 글 · 대표 지시)
-   글자 = 본문 기준(질문·답 14px · 이름·상태·출처 13px) · 흑백 · 16초 반복 · 동작 줄이기 설정이면 멈춘 완성 화면 */
+   글자 = 14px(이름·상태·출처는 회색) · 흑백 · 16초 반복 · 동작 줄이기 설정이면 멈춘 완성 화면 */
 .prose .fig-chat {
 	display: flex;
 	flex-direction: column;
 	gap: 12px;
 	padding: 18px 16px;
 	border: 1px solid var(--line-thin);
-	background: #fafafa;
+	background: var(--soft);
 	font-size: 14px;
-	line-height: 1.65;
+	line-height: 1.6;
 }
 .prose .fig-chat-q {
 	align-self: flex-end;
 	max-width: 85%;
 	padding: 8px 12px;
-	background: #111;
-	color: #fff;
+	background: var(--ink);
+	color: var(--paper);
 	border-radius: 8px;
 	word-break: keep-all;
 }
@@ -561,7 +612,7 @@ hr {
 	align-self: flex-start;
 	max-width: 100%;
 	padding: 10px 14px 12px;
-	background: #ececec;
+	background: var(--paper);
 	border-radius: 8px;
 	word-break: keep-all;
 }
@@ -569,7 +620,7 @@ hr {
 .prose .fig-chat-status,
 .prose .fig-chat-src {
 	display: block;
-	font-size: 13px;
+	font-size: 14px;
 	color: var(--muted);
 }
 .prose .fig-chat-status {
@@ -582,7 +633,7 @@ hr {
 	margin: 4px 0 0;
 	padding: 0;
 	font-size: 14px;
-	line-height: 1.65;
+	line-height: 1.6;
 	text-align: left;
 }
 .prose .fig-chat ul {
@@ -716,16 +767,18 @@ hr {
 }
 
 /* 다국어 (2026-10-14) — 번역본 글자 처리
-   중국어: 띄어쓰기가 없어 keep-all 이면 줄이 안 바뀌고 넘친다 → 기본 줄바꿈. 간체 폰트 우선.
+   중국어: 띄어쓰기가 없어 keep-all 이면 줄이 안 바뀌고 넘친다 → 기본 줄바꿈.
+     Pretendard 에는 한자가 없다 → 영문·숫자 = Pretendard, 한자·중국어 문장부호 = Noto Sans SC.
    영어: 양쪽 맞춤에서 단어 사이가 벌어지지 않게 하이픈 줄바꿈 허용. */
 html[lang='zh-Hans'] {
-	--font-sans: 'Noto Sans SC', 'Noto Sans KR', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+	--font-sans: 'Pretendard Latin', 'Noto Sans SC', 'Pretendard', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
 }
 html[lang='zh-Hans'] body {
 	word-break: normal;
 	line-break: strict;
 }
-html[lang='en'] .prose p {
+html[lang='en'] .prose p,
+html[lang='en'] .prose .fig-labels {
 	hyphens: auto;
 	-webkit-hyphens: auto;
 }

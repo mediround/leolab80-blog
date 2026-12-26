@@ -130,7 +130,7 @@ const related = [...same, ...rest]
 		max-width: 980px;
 		margin: 2.4rem auto 0;
 		aspect-ratio: 16 / 9;
-		border: 1px solid #000;
+		border: 1px solid var(--line);
 		overflow: hidden;
 	}
 	.hero :global(img) {
@@ -143,8 +143,9 @@ const related = [...same, ...rest]
 		padding: 2.4rem 0 0.5rem;
 	}
 	.post-head h1 {
-		font-size: 32px;
-		line-height: 1.32;
+		font-size: 28px;
+		line-height: 1.3;
+		letter-spacing: -0.02em;
 		margin: 0.4em 0 0.5em;
 	}
 	.post-head .meta {
@@ -153,13 +154,19 @@ const related = [...same, ...rest]
 	}
 	.tick {
 		width: 56px;
-		border-top: 2px solid #000;
+		border-top: 2px solid var(--ink);
 		margin: 1.5rem auto 0.5rem;
 	}
 	.related {
 		margin-top: 4.5rem;
-		border-top: 3px solid #000;
+		border-top: 1px solid var(--line);
 		padding-top: 1.6rem;
+	}
+	/* 글 안의 구역 제목 = 20px (홈·목록의 구역 제목만 24→28) */
+	.related .sec-head {
+		font-size: 20px;
+		line-height: 1.35;
+		letter-spacing: -0.01em;
 	}
 	.rel-grid {
 		display: grid;
@@ -171,45 +178,46 @@ const related = [...same, ...rest]
 			grid-template-columns: 1fr;
 		}
 		.post-head h1 {
-			font-size: 26px;
+			font-size: 24px;
 		}
 	}
 	.crumbs {
-		font-size: 13px;
-		letter-spacing: 0.02em;
+		font-size: 14px;
+		line-height: 20px;
 		margin-bottom: 0.6rem;
 	}
 	.crumbs a {
-		color: #000;
+		color: var(--ink);
 		text-decoration: none;
 		border-bottom: 1px solid transparent;
 	}
 	.crumbs a:hover {
-		border-bottom-color: #000;
+		border-bottom-color: var(--ink);
 	}
 	.crumbs span {
 		margin: 0 0.4em;
-		color: #666;
+		color: var(--muted);
 	}
 	/* 미리보기 배포에서만 — 검수 전 번역본 표시 (운영에는 검수 전 번역이 나가지 않는다) */
 	.tr-preview {
-		font-size: 13px;
-		font-weight: 700;
+		font-size: 14px;
+		line-height: 20px;
+		font-weight: 600;
 		color: var(--ink);
 		border: 1px solid var(--line-thin);
 		padding: 8px 14px;
 		margin: 0.6rem 0 1.8rem;
 	}
-	/* 핵심 요약 (2026-10-27) — 마이클리닉 글의 Key points 처럼 제목 아래 위아래 선 사이. 글자는 본문보다 한 단계 작게 */
+	/* 핵심 요약 (2026-10-27) — 마이클리닉 글의 Key points 처럼 제목 아래 위아래 선 사이. 글자는 본문과 같은 16px(공통 기준 2026-12-26) */
 	.key-points {
-		border-top: 1px solid var(--ink);
-		border-bottom: 1px solid var(--line-thin);
+		border-top: 1px solid var(--line);
+		border-bottom: 1px solid var(--line);
 		padding: 1.1rem 0 1.2rem;
 		margin: 0.4rem 0 2.2rem;
 	}
 	.prose .key-points h2 {
-		font-size: 15px;
-		line-height: 1.4;
+		font-size: 16px;
+		line-height: 1.45;
 		margin: 0 0 0.6rem;
 		padding: 0;
 		border: 0;
@@ -219,8 +227,6 @@ const related = [...same, ...rest]
 		padding-left: 1.2em;
 	}
 	.key-points li {
-		font-size: 15px;
-		line-height: 1.7;
 		margin: 0 0 0.45rem;
 	}
 	.key-points li:last-child {

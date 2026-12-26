@@ -8,7 +8,6 @@ import {
 	CATEGORY_DESCRIPTION,
 	type Category,
 	SITE_DESCRIPTION,
-	SITE_TAGLINE,
 } from './consts';
 
 export const LANGS = ['ko', 'en', 'zh'] as const;
@@ -41,7 +40,6 @@ export function splitLangPath(pathname: string): { lang: Lang; basePath: string 
 }
 
 type Dict = {
-	siteTagline: string;
 	siteDescription: string;
 	blogDescription: string;
 	aboutDescription: string;
@@ -84,7 +82,6 @@ type Dict = {
 
 export const UI: Record<Lang, Dict> = {
 	ko: {
-		siteTagline: SITE_TAGLINE, // 한국어 값의 원본 = consts.ts (RSS·llms.txt 와 공유)
 		siteDescription: SITE_DESCRIPTION,
 		blogDescription: BLOG_DESCRIPTION,
 		aboutDescription: ABOUT_DESCRIPTION,
@@ -151,7 +148,6 @@ export const UI: Record<Lang, Dict> = {
 		],
 	},
 	en: {
-		siteTagline: 'A blog about getting better at attracting international patients',
 		siteDescription:
 			'Notes on attracting international patients, on business, and on what lies in between. Written by LEO.',
 		blogDescription:
@@ -232,7 +228,6 @@ export const UI: Record<Lang, Dict> = {
 		],
 	},
 	zh: {
-		siteTagline: '为了更好地吸引国际患者而写的博客',
 		siteDescription: '关于吸引国际患者、商业以及两者之间的思考。由 LEO 亲自撰写的记录。',
 		blogDescription:
 			'按时间倒序汇集 LEOLAB80 的全部文章。LEO 亲自记录了在吸引国际患者一线的经历、用 AI 做这项工作的尝试，以及其间的思考。',

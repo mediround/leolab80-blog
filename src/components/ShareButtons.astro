@@ -43,7 +43,7 @@ const li = `https://www.linkedin.com/sharing/share-offsite/?url=${u}`;
 		max-width: calc(100% - 3em);
 		margin: 3rem auto 0;
 		padding-top: 1.4rem;
-		border-top: 2px solid #000;
+		border-top: 1px solid var(--line);
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
@@ -51,11 +51,12 @@ const li = `https://www.linkedin.com/sharing/share-offsite/?url=${u}`;
 		flex-wrap: wrap;
 	}
 	.share__label {
-		font-size: 11px;
-		letter-spacing: 0.2em;
-		font-weight: 700;
+		font-size: 14px;
+		line-height: 20px;
+		letter-spacing: 0.08em;
+		font-weight: 600;
 		text-transform: uppercase;
-		color: #000;
+		color: var(--ink);
 	}
 	.share__btns {
 		display: flex;
@@ -68,9 +69,9 @@ const li = `https://www.linkedin.com/sharing/share-offsite/?url=${u}`;
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		border: 1px solid #000;
-		background: #fff;
-		color: #000;
+		border: 1px solid var(--line);
+		background: var(--paper);
+		color: var(--ink);
 		cursor: pointer;
 		padding: 0;
 		transition:
@@ -78,18 +79,19 @@ const li = `https://www.linkedin.com/sharing/share-offsite/?url=${u}`;
 			color 0.15s ease;
 	}
 	.share__btn:hover {
-		background: #000;
-		color: #fff;
+		background: var(--ink);
+		border-color: var(--ink);
+		color: var(--paper);
 	}
 	.share__copied {
 		position: absolute;
 		bottom: calc(100% + 7px);
 		left: 50%;
 		transform: translateX(-50%);
-		background: #000;
-		color: #fff;
-		font-size: 11px;
-		letter-spacing: 0.05em;
+		background: var(--ink);
+		color: var(--paper);
+		font-size: 14px;
+		line-height: 20px;
 		padding: 3px 8px;
 		white-space: nowrap;
 		opacity: 0;

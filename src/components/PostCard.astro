@@ -20,13 +20,13 @@ const { title, category, heroImage, lang } = post;
 
 <style>
 	.card {
-		color: #000;
+		color: var(--ink);
 		display: block;
 	}
 	.card-img {
 		position: relative;
 		aspect-ratio: 4 / 3;
-		border: 1px solid #000;
+		border: 1px solid var(--line);
 		overflow: hidden;
 	}
 	.card-img :global(img) {
@@ -35,7 +35,7 @@ const { title, category, heroImage, lang } = post;
 		object-fit: cover;
 	}
 	.card-title {
-		font-size: 17px;
+		font-size: 16px;
 		line-height: 1.45;
 		margin: 12px 0 0;
 	}

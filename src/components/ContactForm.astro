@@ -100,7 +100,8 @@ const c = t(splitLangPath(Astro.url.pathname).lang).contact;
 		display: block;
 		margin-bottom: 14px;
 		font-size: 14px;
-		font-weight: 700;
+		line-height: 20px;
+		font-weight: 600;
 	}
 	form input,
 	form textarea {
@@ -122,9 +123,9 @@ const c = t(splitLangPath(Astro.url.pathname).lang).contact;
 	}
 	form input:focus,
 	form textarea:focus {
-		outline: 2px solid var(--ink);
+		outline: 2px solid var(--blue);
 		outline-offset: -1px;
-		border-color: var(--ink);
+		border-color: var(--blue);
 	}
 	.hp {
 		position: absolute;
@@ -141,9 +142,8 @@ const c = t(splitLangPath(Astro.url.pathname).lang).contact;
 		background: var(--ink);
 		color: var(--paper);
 		font: inherit;
-		font-size: 15px;
-		font-weight: 700;
-		letter-spacing: 0.04em;
+		font-size: 16px;
+		font-weight: 600;
 		cursor: pointer;
 	}
 	button:hover:not(:disabled) {

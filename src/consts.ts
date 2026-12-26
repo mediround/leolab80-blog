@@ -1,7 +1,6 @@
 // 사이트 전역 상수. 어디서든 import 해서 사용.
 
 export const SITE_TITLE = 'LEOLAB80';
-export const SITE_TAGLINE = '외국인환자 유치를 잘하고 싶어서 만든 블로그';
 export const SITE_DESCRIPTION =
 	'외국인환자 유치와 비즈니스, 그리고 그 사이의 메모. LEO가 직접 쓰는 기록.';
 

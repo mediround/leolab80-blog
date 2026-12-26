@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
-import { CATEGORY_SLUG, SITE_DESCRIPTION, SITE_TAGLINE, SITE_TITLE } from '../consts';
+import { CATEGORY_SLUG, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 // llms.txt — AI 검색엔진/LLM용 사이트 안내 (https://llmstxt.org)
 // 빌드 시 글 목록에서 자동 생성되므로 별도 관리가 필요 없다.
@@ -24,7 +24,7 @@ export async function GET(context: APIContext) {
 	const body = [
 		`# ${SITE_TITLE}`,
 		'',
-		`> ${SITE_TAGLINE}. ${SITE_DESCRIPTION}`,
+		`> ${SITE_DESCRIPTION}`,
 		'',
 		'한국어 블로그. 외국인환자 유치 실무, 비즈니스 구조, 그리고 일하며 남기는 메모를 다룬다.',
 		'',
