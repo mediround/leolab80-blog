@@ -15,6 +15,8 @@ keyPoints:
 
 In 2009, when I had just started attracting international patients, it was easier than it is now to introduce Korean medical services to foreigners and get customers to choose them. K-culture, including Korean dramas, and K-beauty were growing popular in Greater China. At the time, my background as a former traditional Chinese medicine doctor in China also worked in my favor as a broker. That is how I ran my facilitation business without much trouble for about ten years.
 
+## Why did the business get harder when patients grew 33-fold?
+
 The number of international patients, counted as unique individuals, grew from about 60,000 in 2009 to about 500,000 in 2019. After the pandemic, it expanded to about 610,000 in 2023, about 1.17 million in 2024, and about 2.01 million in 2025. The number of international patients coming to Korea has clearly grown beyond comparison with when I first started.
 
 <figure>
@@ -25,6 +27,8 @@ The number of international patients, counted as unique individuals, grew from a
 After the pandemic, customers increased, and the market grew, but [the business got harder](/en/blog/foreign-patient-cac/). International patients no longer decide based only on the information that international patient brokers like us provide. Nor do they unconditionally favor Korean medical services as they used to. Customers now arrive having already done a lot of research, so I feel [the value I can add by simply introducing hospitals has shrunk](/en/blog/seventeen-years/).
 
 This market is clearly different now from the one I experienced in the past. How should I understand this changed market?
+
+## What is the chasm?
 
 Geoffrey Moore's *Crossing the Chasm* explains how an innovative technology that requires people to change how they already do things moves from the early market to the mainstream market. In particular, Moore saw that the reasons for buying change sharply [between early adopters and the early majority](https://thoughtbot.com/podcast-transcripts/geoffrey-moore-crossing-the-chasm). Even if you have earned good reviews from earlier customers, you have to build new grounds to persuade the next ones.
 
@@ -44,13 +48,19 @@ Geoffrey Moore's *Crossing the Chasm* explains how an innovative technology that
 - Laggards: put familiar ways and experience first
     - These are the people who adopt the innovation last. They base their judgment on existing ways and experience. In Moore's account, they are customers who are skeptical of the benefits a new technology promises. The term does not simply mean older people or those with less buying power.
 
+## Who are the early and mainstream customers in attracting international patients?
+
 In attracting international patients, I think about these categories in terms of “the choice to use medical services in Korea.” But not everyone who uses Korean medical care for the first time becomes an early adopter. Some may make their first visit after seeing that it is already widely used around them. Nor do I use "early adopter" to mean someone who accepts unproven treatment.
 
 What matters is that early customers and mainstream customers choose for different reasons. When I apply this to my own experience, I think I can understand the customers from Greater China I met from 2009 until the pandemic as part of the early customer group that took an interest in Korean medical care as an option before others. It was a time when, with my background and the interest in Korean culture, it was easy to introduce services and be chosen. I see the change since the pandemic as the international patient attraction market moving from a stage centered on early customers to one where it must win mainstream customers.
 
+## What do customers who arrive well-researched want to confirm?
+
 The customers I meet have already done a lot of research on procedures before I explain anything. For me, when working with these customers, the early majority's criteria are worth keeping in mind. Beyond saying Korean medical care is good, what matters is why that hospital is worth choosing for their situation. That means things like what care it provides, what they can check before visiting, and how people in similar circumstances have used it.
 
 International patients differ in their reasons for visiting and their circumstances. Someone planning to see a doctor during a trip and someone preparing for a long treatment stay need different information and support. For me, too, it matters a great deal to understand customers' choices and preparation first. Even as the market grows, not every consumer in it will become my customer.
+
+## What should come after introducing hospitals?
 
 What Moore calls the whole product is the core product, plus the services and support customers need to get what they want done. Applied to attracting international patients, it means not stopping at introducing hospitals and treatments, but looking at what else customers need to actually receive care.
 
