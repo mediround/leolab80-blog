@@ -7,6 +7,7 @@ import FallbackImage from '../assets/og-home.jpg'; // 홈·목록·소개 기본
 import ProfileImage from '../assets/profile-leo.jpg';
 import {
 	AUTHOR,
+	BING_VERIFICATION,
 	GSC_VERIFICATION,
 	NAVER_VERIFICATION,
 	SITE_TITLE,
@@ -148,6 +149,7 @@ const breadcrumbLd = breadcrumb &&
 
 {GSC_VERIFICATION && <meta name="google-site-verification" content={GSC_VERIFICATION} />}
 {NAVER_VERIFICATION && <meta name="naver-site-verification" content={NAVER_VERIFICATION} />}
+{BING_VERIFICATION && <meta name="msvalidate.01" content={BING_VERIFICATION} />}
 
 {/* 글꼴 = Pretendard 하나 (메디라운드 공통 디자인 기준 v1.2 · 2026-12-26). 회사 홈페이지와 같은 파일을 직접 올려 쓴다(OFL 1.1 · 400/600/700).
     글자 묶음별 조각이라 화면에 쓰인 조각만 받는다 — preload 금지.
