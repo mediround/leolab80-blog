@@ -54,6 +54,14 @@ const { title, shareTitle = title, description, image = FallbackImage, imageAlt 
 const ogImage = new URL(image.src, Astro.site).toString();
 const isHome = basePath === '/'; // 영문·중문 홈도 포함 (2026-12-27)
 const socials = Object.values(SOCIALS);
+// 머리글(로고 700 · 메뉴 600 · 언어 표시 400)에 쓰는 글꼴 조각 — 모든 쪽이 쓰므로 먼저 받아 두어 쪽을 옮길 때 로고·메뉴가 비거나 움직이지 않게 한다.
+// 메뉴 이름(i18n.ts categories)을 바꾸면 한글이 든 조각 번호가 달라질 수 있다 → pretendard-subset-2.css 의 unicode-range 로 다시 확인.
+const headerFonts = [
+	'Bold.subset.91',
+	'SemiBold.subset.91',
+	'Regular.subset.91',
+	...(lang === 'ko' ? ['SemiBold.subset.88', 'SemiBold.subset.89', 'SemiBold.subset.90'] : []),
+];
 
 // 저자·발행처 엔티티(글 JSON-LD와 홈 Organization에서 공유)
 const author = {
@@ -152,16 +160,18 @@ const breadcrumbLd = breadcrumb &&
 {BING_VERIFICATION && <meta name="msvalidate.01" content={BING_VERIFICATION} />}
 
 {/* 글꼴 = Pretendard 하나 (메디라운드 공통 디자인 기준 v1.2 · 2026-12-26). 회사 홈페이지와 같은 파일을 직접 올려 쓴다(OFL 1.1 · 400/600/700).
-    글자 묶음별 조각이라 화면에 쓰인 조각만 받는다 — preload 금지.
-    파일을 바꿀 때는 새 폴더 이름으로 올린다(vercel.json 이 /fonts/ 를 1년 보관시킨다). */}
-<link rel="stylesheet" href="/fonts/pretendard/pretendard-subset.css" />
+    글자 묶음별 조각이라 화면에 쓰인 조각만 받는다 — preload 는 머리글에 쓰는 조각(headerFonts)만.
+    파일을 바꿀 때는 새 이름으로 올린다(vercel.json 이 /fonts/ 를 1년 보관시킨다).
+    -2 (2026-12-27) = font-display 를 swap → fallback: 쪽을 옮길 때마다 기본 글꼴이 먼저 보였다가 바뀌며 로고·메뉴가 움직이던 것을 없앤다. */}
+{headerFonts.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/pretendard/Pretendard-${f}.woff2`} />)}
+<link rel="stylesheet" href="/fonts/pretendard/pretendard-subset-2.css" />
 {/* 중국어(간체) 페이지만: Pretendard 에 한자가 없어 한자는 Noto Sans SC, 영문·숫자는 Pretendard */}
 {
 	lang === 'zh' && (
 		<>
 			<link rel="preconnect" href="https://fonts.googleapis.com" />
 			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-			<link rel="stylesheet" href="/fonts/pretendard/pretendard-latin.css" />
+			<link rel="stylesheet" href="/fonts/pretendard/pretendard-latin-2.css" />
 			<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&display=swap" />
 		</>
 	)
